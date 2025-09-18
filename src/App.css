@@ -1,0 +1,80 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+ background-color: #414345;
+    color: #eaf6fb;
+    font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.titulo{
+  text-align: center;
+  color: #00c6ff;
+  font-family: "Orbitron", "Roboto", sans-serif;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px #00c6ff88;
+}
+
+
+
+
+/* lista dos palestrantes */
+.speaker-list {
+  display: flex;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* cada card */
+.speaker-card {
+   background: #232526;
+  border-radius: 16px;
+  padding: 2rem 1rem;
+  box-shadow: 0 0 16px #00c6ff44;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: box-shadow 0.3s, transform 0.2s;
+  width: 100%;
+  max-width: 330px;
+}
+
+.speaker-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* imagem do palestrante */
+.speaker-img {
+ max-width: 150px;
+  height: auto;
+  border-radius: 50%;
+  margin-bottom: 0.7rem;
+  box-shadow: 0 0 8px #00c6ff88;
+}
+
+.speaker-info h3 {
+  font-family: "Orbitron", "Roboto", sans-serif;
+  color: #00c6ff;
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+  text-align: center;
+}
+
+.speaker-info p {
+ font-family: "Roboto Mono", "Roboto", monospace;
+  color: #eaf6fb;
+  font-size: 0.95rem;
+  text-align: center;
+  justify-content: center;
+}
+
+
+.speaker-info span {
+  font-size: 14px;
+  font-weight: bold;
+  color: #0073e6;
+}
